@@ -1,0 +1,4 @@
+query.txt
+*.log
+.env
+__pycache__/
